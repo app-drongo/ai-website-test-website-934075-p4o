@@ -44,16 +44,13 @@ export default function Navigation(props: NavigationProps) {
             className="flex items-center gap-2 hover:opacity-80 transition-opacity duration-200"
           >
             <Image
-              src="https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/acc98b924b6b199cf8502f0c6413e7d9.svg"
+              src="https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/3c4cbc8a6ce64bc0bbfc5c1e940da3eb.svg"
               alt="Webline Logo"
               width={120}
               height={48}
               className="h-10 md:h-12 lg:h-14 w-auto object-contain"
               data-editable-src="logoSrc"
             />
-            <span className="font-bold text-xl tracking-tight" data-editable="brandName">
-              {config.brandName}
-            </span>
           </button>
 
           {/* Desktop Navigation */}
@@ -103,16 +100,13 @@ export default function Navigation(props: NavigationProps) {
                     className="flex items-center gap-2 pb-4 border-b border-border hover:opacity-80 transition-opacity duration-200"
                   >
                     <Image
-                      src="https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/acc98b924b6b199cf8502f0c6413e7d9.svg"
+                      src="https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/3c4cbc8a6ce64bc0bbfc5c1e940da3eb.svg"
                       alt="Webline Logo"
                       width={120}
                       height={48}
                       className="h-8 md:h-10 w-auto object-contain"
                       data-editable-src="logoSrc"
                     />
-                    <span className="font-bold text-lg" data-editable="brandName">
-                      {config.brandName}
-                    </span>
                   </button>
 
                   {/* Mobile Navigation Items */}
