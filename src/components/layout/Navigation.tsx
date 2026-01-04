@@ -44,7 +44,7 @@ export default function Navigation(props: NavigationProps) {
             className="flex items-center gap-2 hover:opacity-80 transition-opacity duration-200"
           >
             <Image
-              src="https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/7f67e4b9f19c14355f3ffe3a82bbc01b.png"
+              src="https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/acc98b924b6b199cf8502f0c6413e7d9.svg"
               alt="Webline Logo"
               width={120}
               height={48}
@@ -103,7 +103,7 @@ export default function Navigation(props: NavigationProps) {
                     className="flex items-center gap-2 pb-4 border-b border-border hover:opacity-80 transition-opacity duration-200"
                   >
                     <Image
-                      src="https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/7f67e4b9f19c14355f3ffe3a82bbc01b.png"
+                      src="https://pub-60de11c8c43b49ea9bd786eb6273aa91.r2.dev/acc98b924b6b199cf8502f0c6413e7d9.svg"
                       alt="Webline Logo"
                       width={120}
                       height={48}
